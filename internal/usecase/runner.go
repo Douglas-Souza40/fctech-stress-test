@@ -15,7 +15,12 @@ type Runner struct{
 }
 
 func NewRunner() *Runner {
-    return &Runner{client: infra.NewHTTPClient(10 * time.Second)}
+    return NewRunnerWithClient(infra.NewHTTPClient(10 * time.Second))
+}
+
+// NewRunnerWithClient cria um Runner usando um http.Client injetado (útil para testes)
+func NewRunnerWithClient(c *http.Client) *Runner {
+    return &Runner{client: c}
 }
 
 // Run executa o teste de carga

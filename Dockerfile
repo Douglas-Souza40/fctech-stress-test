@@ -1,7 +1,8 @@
 # Build stage
 FROM golang:1.24-alpine AS build
 WORKDIR /src
-COPY go.mod go.sum ./
+# Copia apenas go.mod primeiro (go.sum pode não existir no repositório local)
+COPY go.mod ./
 RUN go mod download
 COPY . .
 RUN CGO_ENABLED=0 GOOS=linux GOARCH=amd64 go build -o /bin/stresstest ./cmd/cli
