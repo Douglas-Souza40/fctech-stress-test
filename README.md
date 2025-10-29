@@ -78,7 +78,7 @@ Notas e dicas
     - suporte a métodos POST/headers/payload,
     - testes unitários para a lógica de distribuição de requests.
 
-Próximos passos sugeridos (opcionais)
+Próximos passos (opcionais)
 -----------------------------------
 
 1. Adicionar coleta de latências por request e calcular percentis.
