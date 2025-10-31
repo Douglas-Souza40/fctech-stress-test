@@ -82,8 +82,7 @@ Próximos passos (opcionais)
 -----------------------------------
 
 1. Adicionar coleta de latências por request e calcular percentis.
-2. Implementar testes unitários (mock do client HTTP) para validar contagens.
-3. Adicionar `golangci-lint` e um workflow CI para build/test/lint.
+2. Adicionar `golangci-lint` e um workflow CI para build/test/lint.
 
 Contribuições e uso
 -------------------
